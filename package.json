@@ -1,0 +1,25 @@
+{
+  "name": "typescript-5-fundamentals",
+  "version": "1.0.0",
+  "description": "Working with TypeScript for the first time! Let's do it!",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jonathan-jaber/typescript-5-fundamentals.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/jonathan-jaber/typescript-5-fundamentals/issues"
+  },
+  "homepage": "https://github.com/jonathan-jaber/typescript-5-fundamentals#readme",
+  "devDependencies": {
+    "@types/node": "^24.3.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  }
+}
